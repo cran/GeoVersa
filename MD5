@@ -1,0 +1,7 @@
+70f55e3b3c6dd89f535e2859949a33c3 *DESCRIPTION
+b1312316b7efccdcdcda8f5e13cd002d *LICENSE
+3d142b948a0a821decf5943eb983b3ec *NAMESPACE
+1d403731275ac4c5e0437d7e820b2394 *R/dbtarf.R
+f8b8a6a2cd0dffedf7b838c7e32b9ed6 *man/dbtarf_train_predict.Rd
+2f095d1f219b94c550824090042752ad *tests/testthat.R
+76fc58b56eda88896d200b2fa1fd6053 *tests/testthat/test-dbtarf.R
